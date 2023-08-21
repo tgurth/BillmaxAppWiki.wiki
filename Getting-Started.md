@@ -39,6 +39,7 @@
 6. Click on the white "Play" button on the top left of the screen to get the app running
 
 # Android Instructions
+You will need `Android Studio` installed. Specific instructions can be found on the [Flutter Docs](https://docs.flutter.dev/get-started/test-drive?tab=terminal).
 
 # Flutter Instructions
 ### Getting things running...
