@@ -13,3 +13,5 @@ The app is a Flutter mobile app written primarily in Dart. Offline capabilities 
 - [Flutter](https://flutter.dev/)
 - [Dart Documentation](https://dart.dev/guides)
 - [Hive Database](https://pub.dev/packages/hive)
+
+To see the actual docs for functions and objects, serve the `docs/api` folder in a browser, and navigate through the HTML :). This wiki is more tutorial-esque on a broader view.
