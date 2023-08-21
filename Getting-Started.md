@@ -1,5 +1,5 @@
+# IOS Instructions
 ### Directory Structure:
-
 
 
 | BillmaxApp | BillmaxApp          |
@@ -7,28 +7,6 @@
 | Flutter    | Billmax-Main        |
 |            | Billmax_Technicians |
 
-
-### Getting things running...
-
-First set up your text editor using Flutter's [instructions](https://docs.flutter.dev/get-started/editor).
-
-> It may say having trouble finding the Flutter SDK. In that case, click the "Locate SDK" button and navigate your file structure to select the Flutter folder.
-
-You can then drag and drop your `Billmax_Technicians` folder onto the vscode screen to open it up. To open a terminal, go to `Terminal` along the top, then new terminal.
-
-
-1. `cd` into `BillmaxApp` (maybe need to get there from `cd ..`)
-2. run ``export PATH="$PATH:`pwd`/flutter/bin"``
-3. `cd` into `Billmax-Main`
-4. `cd` into `Billmax_Technicians`
-5. run `open -a Simulator` or, go to `Xcode -> Xcode -> Developer Tools -> Simulator`
-6. run `flutter run`
-
-#### Using Flutter Commands with the Simulator
-1. `q` will quit the app
-2. `r` will refresh it
-3. `R` will reload the whole app (use this to get back to the login)
-4. `p` opens up the debug inspector
 
 
 ## Installing GIT and Github
@@ -59,3 +37,28 @@ You can then drag and drop your `Billmax_Technicians` folder onto the vscode scr
 5. Wait for the right hand side of the bar to say it is ready
 ![](https://hackmd.io/_uploads/rJyN4-es2.png)
 6. Click on the white "Play" button on the top left of the screen to get the app running
+
+# Android Instructions
+
+# Flutter Instructions
+### Getting things running...
+
+First set up your text editor using Flutter's [instructions](https://docs.flutter.dev/get-started/editor).
+
+> It may say having trouble finding the Flutter SDK. In that case, click the "Locate SDK" button and navigate your file structure to select the Flutter folder.
+
+You can then drag and drop your `Billmax_Technicians` folder onto the vscode screen to open it up. To open a terminal, go to `Terminal` along the top, then new terminal.
+
+
+1. `cd` into `BillmaxApp` (maybe need to get there from `cd ..`)
+2. run ``export PATH="$PATH:`pwd`/flutter/bin"``
+3. `cd` into `Billmax-Main`
+4. `cd` into `Billmax_Technicians`
+5. run `open -a Simulator` or, go to `Xcode -> Xcode -> Developer Tools -> Simulator`
+6. run `flutter run`
+
+#### Using Flutter Commands with the Simulator
+1. `q` will quit the app
+2. `r` will refresh it
+3. `R` will reload the whole app (use this to get back to the login)
+4. `p` opens up the debug inspector
